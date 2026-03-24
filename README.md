@@ -113,7 +113,7 @@ Ph.D. candidate in Electrical Engineering at ASU with 5+ years of experience bui
 
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: *[www.linkedin.com/in/mohitmalu]*
+* 💼 LinkedIn: *www.linkedin.com/in/mohitmalu*
 * 📧 Email: *[mmalu@asu.edu](mailto:mmalu@asu.edu)*
 
 ---
