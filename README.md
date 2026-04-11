@@ -129,4 +129,5 @@ Building **next-generation optimization and learning systems** that are:
 ---
 
 ⭐️ *Open to collaborations in Bayesian Optimization, Scientific ML, and Quantum Machine Learning.*
+google-site-verification: googlee07b1e96504892ef.html
 
